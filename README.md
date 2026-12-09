@@ -105,7 +105,7 @@ Annoter une IRM demande l'avis d'un radiologue : c'est long et coûteux. Une app
 | 2. Prétraiter et extraire les caractéristiques | Terminée |
 | 3. Réaliser une analyse non supervisée | Terminée |
 | 4. Appliquer une méthode semi-supervisée | Terminée |
-| Synthèse et recommandations de passage à l'échelle | À venir |
+| Synthèse et recommandations de passage à l'échelle | [Chiffrage et critères de décision](docs/docs/pipeline/passage-a-lechelle.md) |
 
 <p align="right">(<a href="#readme-top">retour en haut</a>)</p>
 
@@ -194,6 +194,14 @@ La commande ajuste la standardisation, la PCA et K-Means sur le jeu d'entraînem
 
 Les clusterings de `03.01` et les entraînements de `03.02` et `03.03` sont enregistrés dans MLflow : `make mlflow-ui` ouvre l'interface.
 
+### Livrables de soutenance
+
+1. [Préparation, extraction et analyse non supervisée](livrables/01-preparation-et-clustering.ipynb). Comprend le prétraitement, les embeddings, le clustering et la production des labels faibles.
+2. [Apprentissage semi-supervisé et expérimentations](livrables/02-apprentissage-semi-supervise.ipynb). Comprend la comparaison A/B/C et les variantes évaluées sur plusieurs graines.
+3. [Support de présentation PowerPoint](<livrables/BrainScanAI — Soutenance.pptx>).
+
+Les deux notebooks incluent les sorties enregistrées. Pour les réexécuter depuis le dépôt, installer l'environnement avec `uv sync`, placer les données brutes dans `data/raw/`, exécuter `make data`, puis ouvrir les notebooks dans l'ordre avec `uv run jupyter notebook`.
+
 ### Consulter la documentation
 
 ```bash
@@ -226,6 +234,8 @@ make test          # Exécuter les tests
 │   └── raw            <- Données brutes immuables
 │
 ├── docs               <- Documentation MkDocs (voir docs/mkdocs.yml)
+│
+├── livrables          <- Deux notebooks de remise et support de présentation
 │
 ├── models             <- Modèles entraînés et prédictions sérialisées
 │

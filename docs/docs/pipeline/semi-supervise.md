@@ -34,7 +34,7 @@ flowchart TB
 
 Les trois partent du même **ResNet50 pré-entraîné sur ImageNet**, avec le même prétraitement que l'extraction des features (niveaux de gris, 224 × 224, normalisation d'ImageNet). Toutes les couches sont gelées, sauf `layer4` et la couche de classification, remplacée par une couche linéaire à deux sorties : 14,97 millions de paramètres entraînables sur 23,51 millions (63,7 %). Le modèle C **poursuit** l'entraînement de B. Le jeu de test (15 images) n'est lu qu'une fois par modèle.
 
-### Réglages, fixés d'avance et jamais ajustés
+### Réglages de l’expérience de référence
 
 | Réglage | Valeur |
 |---|---|
