@@ -28,7 +28,7 @@ flowchart TB
 
 ### Pourquoi les niveaux de gris
 
-Deux prétraitements sont comparés sur les 97 images annotées, avec un modèle de référence (régression logistique, validation croisée stratifiée répétée, AUC moyenne ± écart-type).
+Deux prétraitements sont comparés sur les 97 images annotées, avec un modèle de référence (régression logistique, validation croisée stratifiée répétée, AUC moyenne ± écart-type). Cette analyse exploratoire inclut les images affectées ensuite à la validation et au test.
 
 | Prétraitement | AUC de `layer4` |
 |---|---|
@@ -99,7 +99,7 @@ Les zones chaudes sont surtout de larges zones au centre de la tête. Sur deux c
 
 ## Coût de calcul
 
-Le débit mesuré est d'environ **166 images par seconde** sur un GPU Apple (MPS), soit environ **7 heures** pour 4 millions d'images sur cette machine. Il varie d'une exécution à l'autre. Cette estimation servira aux recommandations de passage à l'échelle.
+Le débit mesuré est d'environ **166 images par seconde** sur un GPU Apple (MPS), soit environ **7 heures** pour 4 millions d'images sur cette machine. Il varie d'une exécution à l'autre. Le [chiffrage du passage à l'échelle](passage-a-lechelle.md#budget-de-5-000) inclut aussi le traitement des données et la revue experte.
 
 ## Lancer l'extraction
 

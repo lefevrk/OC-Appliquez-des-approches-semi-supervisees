@@ -80,6 +80,7 @@ nav:
       - Analyse non supervisée: pipeline/analyse-non-supervisee.md
       - Méthode semi-supervisée: pipeline/semi-supervise.md
       - Expérimentations: pipeline/semi-supervise-experiences.md
+      - Passage à l’échelle: pipeline/passage-a-lechelle.md
   - Référence:
       - Configuration: reference/config.md
       - Dataset: reference/dataset.md
